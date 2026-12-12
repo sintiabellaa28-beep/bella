@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+:root{--ink:#172b4d;--brand:#174b8b;--accent:#ffbd45;--soft:#f4f7fb}
+*{font-family:'Plus Jakarta Sans',sans-serif}body{background:#f8fafc;color:var(--ink)}
+.shop-nav{background:linear-gradient(100deg,#123a6b,#1764a5);box-shadow:0 5px 20px #173b631c}
+.navbar-brand{font-size:1.45rem;letter-spacing:-.7px}.navbar-brand span{color:var(--accent)}
+.hero{background:linear-gradient(120deg,#123a6bdf,#1764a5c9),url('../img/hiasan-dinding.webp') center/cover;border-radius:24px;color:white;padding:4.5rem 3rem;min-height:300px}
+.hero h1{font-weight:800;max-width:650px;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-1.5px}
+.section-title{font-weight:800;letter-spacing:-.7px}.product-card{border:0;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #102d4a0d;height:100%;transition:.2s}
+.product-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #102d4a18}
+.product-card img{height:210px;object-fit:cover;background:#eef2f7}.price{color:#145da0;font-weight:800}.category-pill{background:#e8f1fb;color:#19548d}
+.btn-primary{background:#175b9c;border-color:#175b9c}.btn-primary:hover{background:#104577}
+.panel{background:white;border:1px solid #e7edf4;border-radius:18px;padding:1.4rem;box-shadow:0 5px 20px #173b6308}
+.auth-wrap{max-width:520px;margin:2rem auto}.footer{background:white;border-top:1px solid #e8edf3}
+.table>:not(caption)>*>*{padding:.85rem}.stat-card{border:0;border-radius:16px;color:white;background:linear-gradient(135deg,#174b8b,#2782bf)}
+.stat-card.gold{background:linear-gradient(135deg,#d58a12,#ffc44f);color:#392707}
+.product-detail{max-height:430px;object-fit:contain;background:white;border-radius:18px;width:100%}
